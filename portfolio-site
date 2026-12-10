@@ -1,0 +1,8 @@
+portfolio-site/
+├── index.html
+├── projects.html
+├── about.html
+├── css/
+│   └── styles.css
+└── js/
+    └── main.js

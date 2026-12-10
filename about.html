@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About &amp; Contact | IT &amp; Systems Support Portfolio</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header>
+    <nav aria-label="Primary Navigation" class="container nav-container">
+      <a href="index.html" class="logo">IT Portfolio</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="about.html" aria-current="page">About &amp; Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content" class="container">
+    <section class="about-section">
+      <h1>About My Background</h1>
+      <p>I am an IT professional based in New York City with one year of hands-on technical support experience. I am currently completing my Associate Degree in Information Technology (graduating 2027) and preparing for my CompTIA A+ certification.</p>
+      <p>My approach to IT combines clear communication with methodical troubleshooting—ensuring end-users feel supported while root causes are resolved permanently.</p>
+    </section>
+
+    <section class="contact-section" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact Me</h2>
+      <p>Have an IT support opportunity or question? Send a message below.</p>
+
+      <!-- JS Interaction 2: Keyboard-Accessible Form Validation -->
+      <form id="contact-form" novalidate>
+        <div class="form-group">
+          <label for="name">Full Name <span aria-hidden="true">*</span></label>
+          <input type="text" id="name" name="name" required aria-describedby="name-error">
+          <span class="error-msg" id="name-error" aria-live="polite"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address <span aria-hidden="true">*</span></label>
+          <input type="email" id="email" name="email" required aria-describedby="email-error">
+          <span class="error-msg" id="email-error" aria-live="polite"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message (minimum 15 characters) <span aria-hidden="true">*</span></label>
+          <textarea id="message" name="message" rows="5" required aria-describedby="message-error"></textarea>
+          <span class="error-msg" id="message-error" aria-live="polite"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <div id="form-success" class="success-msg" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 IT Portfolio. Built with semantic HTML, CSS, and JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

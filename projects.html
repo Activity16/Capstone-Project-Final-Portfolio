@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects &amp; Work | IT &amp; Systems Support Portfolio</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header>
+    <nav aria-label="Primary Navigation" class="container nav-container">
+      <a href="index.html" class="logo">IT Portfolio</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="about.html">About &amp; Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content" class="container">
+    <h1>Technical Projects &amp; Labs</h1>
+    <p>Filter my hands-on IT infrastructure, networking, and web development work by category.</p>
+
+    <!-- JS Interaction 1: Keyboard-Accessible DOM Filter -->
+    <div class="filter-controls" role="group" aria-label="Filter projects by category">
+      <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All Projects</button>
+      <button type="button" class="filter-btn" data-filter="networking" aria-pressed="false">Networking</button>
+      <button type="button" class="filter-btn" data-filter="systems" aria-pressed="false">Systems &amp; Help Desk</button>
+      <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web Development</button>
+    </div>
+
+    <div id="filter-status" class="sr-only" aria-live="polite">Showing all projects.</div>
+
+    <section class="grid-3" id="projects-grid" aria-label="Project list">
+      <article class="card project-card" data-category="systems">
+        <h2>Active Directory Home Lab</h2>
+        <p class="tag">Systems &amp; Help Desk</p>
+        <p>Configured a Windows Server virtual environment to manage user accounts, Group Policy Objects (GPOs), and organizational units.</p>
+      </article>
+
+      <article class="card project-card" data-category="networking">
+        <h2>SOHO Network Segmentation</h2>
+        <p class="tag">Networking</p>
+        <p>Designed and deployed VLANs, static IP assignments, and firewall rules to isolate IoT devices from primary workstations.</p>
+      </article>
+
+      <article class="card project-card" data-category="web">
+        <h2>Accessible Portfolio Website</h2>
+        <p class="tag">Web Development</p>
+        <p>Engineered a responsive, WCAG AA-compliant 3-page website with zero WAVE errors and keyboard-first JavaScript interactions.</p>
+      </article>
+
+      <article class="card project-card" data-category="systems">
+        <h2>Ticketing Workflow Knowledge Base</h2>
+        <p class="tag">Systems &amp; Help Desk</p>
+        <p>Authored 15+ standard operating procedures (SOPs) for common VPN, printer, and Office 365 issues to reduce resolution times.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 IT Portfolio. Built with semantic HTML, CSS, and JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
